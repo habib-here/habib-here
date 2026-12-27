@@ -1,78 +1,42 @@
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="HABIB_ // security :: systems :: networks" src="assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Habib Ahmed, cloud and network security engineer">
 </picture>
 
-</div>
+I build private networks, Linux servers and cloud setups that stay up and stay closed to strangers. WireGuard access with no public SSH, servers that only answer to Cloudflare, and failover tested by killing the main server.
 
-## `// ABOUT`
+I work from Pakistan (UTC+5) and co-founded [VulnFox](https://vulnfox.com), a three-person engineering team.
 
-```text
-$ whoami
-security-minded systems builder. i like software that runs close to the
-metal — raw TCP pipelines, file-integrity monitors, encrypted channels,
-and networks wired together by hand.
+**[Hire me on Upwork](https://www.upwork.com/freelancers/~010f699ec80aa88a90)** · [Website](https://habib-here.github.io) · [LinkedIn](https://www.linkedin.com/in/habib-here) · [habib@vulnfox.com](mailto:habib@vulnfox.com) · [hcryptoismine@gmail.com](mailto:hcryptoismine@gmail.com)
 
-$ cat focus.txt
-[01] CYBERSECURITY   threat detection · integrity monitoring · applied crypto
-[02] NETWORKING      routing protocols · VPN control planes · socket programming
-[03] SYSTEMS         linux · containers · low-level C++ & assembly
-```
+## From client work
 
-## `// STACK`
+A Next.js site kept throwing Cloudflare 520 errors, and the server looked like the obvious suspect. I logged 27 incidents. The apps answered every time, but the tunnel kept dropping. **Moving it from HTTP/2 to QUIC stopped the errors.** [How I found it](https://habib-here.github.io/work/cloudflare-tunnel/)
 
-```text
-LANGUAGES    Python ░ C++ ░ Shell ░ JavaScript ░ Java ░ x86 Assembly (MASM)
-SECURITY     SHA-256 integrity pipelines ░ AES / Diffie-Hellman ░ WireGuard ░ zero-trust
-NETWORKS     EIGRP ░ OSPF ░ RIP ░ VLSM ░ NAT ░ ACLs ░ raw sockets
-SYSTEMS      Linux ░ Docker ░ Git ░ TCP streaming ░ CI/CD
-```
+## Code you can read
 
-## `// SELECTED WORK`
+**[Zero trust WireGuard control plane](https://github.com/habib-here/Automated-Zero-Trust-WireGuard-VPN-Control-Plane)**<br>
+Runs a WireGuard VPN from an API and a dashboard instead of hand-edited config files. Every admin needs a one-time code to sign in, and every change goes into a signed log you can check offline. Python, FastAPI, PostgreSQL, Redis. Built with Muhammad Akash Waris and Abdullah Noman.
 
-| INDEX | REPOSITORY | NOTES |
-|:-----:|:-----------|:------|
-| `00` | [**Secure-File-Integrity-Monitor**](https://github.com/habib-here/Secure-File-Integrity-Monitor) | File integrity monitoring agent — real-time threat detection, SHA-256 verification, immutable logging. Docker-ready for SOC deployment. |
-| `01` | [**Edge-Health-Monitor**](https://github.com/habib-here/Edge-Health-Monitor) | Containerized producer–consumer pipeline streaming live system metrics over raw TCP with threshold alerting. Native Linux utilities only — no agents, no cloud. |
-| `02` | [**Secure-Communication-System**](https://github.com/habib-here/Secure-Communication-System) | Client–server chat with Diffie–Hellman key exchange and AES-CBC encrypted authentication. |
-| `03` | [**Advanced-Network-Simulation**](https://github.com/habib-here/Advanced-Network-Simulation-Integrating-EIGRP-OSPF-RIP-with-VLSM-NAT-ACLs) | Multi-protocol network design integrating EIGRP, OSPF & RIP with VLSM, NAT and ACLs. |
-| `04` | [**Inventory-Management-System**](https://github.com/habib-here/Inventory-Management-System-using-BST) | C++ inventory engine built on binary search trees. |
+**[SecureGrant](https://github.com/habib-here/SecureGrant)**<br>
+Encrypted file storage where access is a signed pass that works once and expires in 75 seconds. Files are decrypted in the browser. Rust and WebAssembly, with a threat model that says what it doesn't protect.
 
-## `// ACTIVITY`
+## Systems I broke on purpose
 
-<div align="center">
+- [Quorum](https://habib-here.github.io/projects/quorum/): killed the leader of a Postgres cluster. **No confirmed write lost in 6 failure drills.**
+- [Exit Ramp](https://habib-here.github.io/projects/exit-ramp/): killed the main site of a two-site app. **Reads back in 5.1 seconds, writes in 15.6.**
+- [Meshgate](https://habib-here.github.io/projects/meshgate/): tested who can reach what across an office and two clouds. **30 of 30 checks right.**
+- [Sentinel Sweep](https://habib-here.github.io/projects/sentinel-sweep/): scanned deliberately weak cloud code. **5 fixes closed every attack path found.**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/habib-here/habib-here/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/habib-here/habib-here/output/github-snake.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/habib-here/habib-here/output/github-snake.svg" width="100%">
-</picture>
+All four run in Docker. Each page has a short video, the numbers and what I didn't test.
 
-<br><br>
+## Writing
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=habib-here&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&text_color=9e9e9e&icon_color=ffffff&ring_color=ffffff&hide_rank=false&include_all_commits=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=habib-here&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&text_color=4a4a4a&icon_color=000000&ring_color=000000&hide_rank=false&include_all_commits=true">
-  <img alt="github stats" src="https://github-readme-stats.vercel.app/api?username=habib-here&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&text_color=4a4a4a&icon_color=000000&ring_color=000000&include_all_commits=true">
-</picture>
+- [Your HA Postgres should be able to count its lost writes](https://habib-here.github.io/writing/counting-lost-writes/)
+- [Closing SSH to the world broke zero attack paths](https://habib-here.github.io/writing/closing-ssh-broke-zero-paths/)
 
-</div>
+## Work with me
 
-## `// CONTACT`
+Got a server, VPN or tunnel that's misbehaving? [Tell me what it's doing](mailto:habib@vulnfox.com) or [send me the job on Upwork](https://www.upwork.com/freelancers/~010f699ec80aa88a90).
 
-```text
-$ cat contact.txt
-GITHUB    github.com/habib-here
-WEB       habib-here.github.io
-EMAIL     hcryptoismine@gmail.com
-```
-
-<div align="center">
-<br>
-
-`MONOTONE BY DESIGN — NO COLORS WERE HARMED`
-
-</div>
+I work with WireGuard, pfSense, OpenWrt, nftables, Cloudflare, NGINX, Docker, Ubuntu, Debian, Hetzner, Oracle Cloud, Prometheus, Grafana, PostgreSQL, GitHub Actions and Python.
