@@ -1,6 +1,5 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-dark-phone.svg">
-  <source media="(max-width: 600px)" srcset="assets/card-light-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/card-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
   <img src="assets/card-light.svg" width="100%" alt="Habib Ahmed, cloud and network security engineer. Portrait drawn in text characters, next to a list of the tools he works with.">
 </picture>
