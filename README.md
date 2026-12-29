@@ -1,6 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Habib Ahmed, cloud and network security engineer">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/card-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
+  <img src="assets/card-light.svg" width="100%" alt="Habib Ahmed, cloud and network security engineer. Portrait drawn in text characters, next to a list of the tools he works with.">
 </picture>
 
 I build private networks, Linux servers and cloud setups that stay up and stay closed to strangers. WireGuard access with no public SSH, servers that only answer to Cloudflare, and failover tested by killing the main server.
